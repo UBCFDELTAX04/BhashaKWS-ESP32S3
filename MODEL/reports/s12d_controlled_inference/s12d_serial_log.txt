@@ -1,0 +1,19 @@
+﻿=== S12D: ESP32-S3 CONTROLLED INT8 INFERENCE TEST ===
+Internal heap before model: 211596 B | Free PSRAM: 8386096 B
+AllocateTensors: kTfLiteOk | arena_used=72092 / 131072 bytes
+Internal heap after AllocateTensors: 211380 B | delta: 216 B
+Input: dims=(1,49,40,1) type=INT8 scale=0.10248162 zp=-128
+Output: dims=(1,8) type=INT8 scale=0.00390625 zp=-128
+OUT 0 vec0_silence time_us=309775 argmax=0 conf=0.9922 q=126,-128,-128,-127,-127,-128,-128,-128
+OUT 1 vec1_low_speech_like time_us=309546 argmax=3 conf=0.5078 q=-128,-111,-128,2,-39,-128,-109,-127
+OUT 2 vec2_high_speech_like time_us=309573 argmax=6 conf=0.9727 q=-128,-121,-128,-128,-128,-128,121,-128
+OUT 3 vec3_bg_noise time_us=309591 argmax=0 conf=0.7891 q=74,-117,-114,-117,-112,-127,-127,-127
+OUT 4 vec4_hindi_shuru time_us=309736 argmax=7 conf=0.8555 q=-128,-91,-128,-128,-128,-128,-128,91
+OUT 5 vec5_english_stop time_us=309580 argmax=2 conf=0.9922 q=-128,-126,126,-128,-128,-128,-128,-128
+OUT 6 vec6_hindi_band time_us=309587 argmax=5 conf=0.9961 q=-128,-127,-128,-128,-128,127,-128,-128
+OUT 7 vec7_hindi_nahi time_us=309577 argmax=6 conf=0.9609 q=-128,-119,-128,-128,-128,-127,118,-128
+OUT 8 vec8_english_no time_us=309713 argmax=3 conf=0.9219 q=-128,-126,-128,108,-110,-128,-128,-128
+OUT 9 vec9_english_go time_us=309601 argmax=4 conf=0.8750 q=-128,-113,-127,-113,96,-128,-128,-128
+STABILITY_100: repeats=100 mismatches=0 min_us=309246 mean_us=309276.3 max_us=309597
+MEMORY_AFTER_100: internal_free=211116 B | free_psram=8386096 B | stack_hwm_words=5876
+=== S12D COMPLETE ===

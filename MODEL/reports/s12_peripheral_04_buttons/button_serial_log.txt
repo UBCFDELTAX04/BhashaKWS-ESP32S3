@@ -1,0 +1,101 @@
+﻿==========================================
+S12-PERIPHERAL-04: THREE-BUTTON DIAGNOSTIC
+Pins: GPIO10, GPIO11, GPIO12 | Debounce: 40 ms | Mode: INPUT_PULLUP (active-low)
+=== ELECTRICAL WIRING CHECK ===
+WIRING_CHECK BTN3_GPIO12: INPUT_PULLDOWN_HIGH=0/20 INPUT_PULLUP_HIGH=50/50 -> ACTIVE_LOW_OK
+INIT_STATE | GPIO10=IDLE(1) GPIO11=IDLE(1) GPIO12=IDLE(1)
+BUTTON_DIAG_READY
+STATUS t=13170 ms | G10(p=0,r=0,g=0,s=1) G11(p=0,r=0,g=0,s=1) G12(p=0,r=0,g=0,s=1)
+STATUS t=18170 ms | G10(p=0,r=0,g=0,s=1) G11(p=0,r=0,g=0,s=1) G12(p=0,r=0,g=0,s=1)
+STATUS t=23170 ms | G10(p=0,r=0,g=0,s=1) G11(p=0,r=0,g=0,s=1) G12(p=0,r=0,g=0,s=1)
+STATUS t=28170 ms | G10(p=0,r=0,g=0,s=1) G11(p=0,r=0,g=0,s=1) G12(p=0,r=0,g=0,s=1)
+EVENT BTN1_GPIO10 PRESS (count=1) | t=235390 ms | EVENT BTN1_GPIO10 PRESS (count=2) | t=248944 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=2, held=162 ms) | t=249106 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=3) | t=249526 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=3, held=190 ms) | t=249716 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=4) | t=250194 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=4, held=180 ms) | t=250374 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=5) | t=250810 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=5, held=100 ms) | t=250910 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=6) | t=251072 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=6, held=144 ms) | t=251216 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=7) | t=251372 ms | mask=[G10:1 G11:0 G12:0] sim=1
+STATUS t=251434 ms | G10(p=7,r=6,g=0,s=0) G11(p=0,r=0,g=0,s=1) G12(p=0,r=0,g=0,s=1)
+EVENT BTN1_GPIO10 RELEASE (count=7, held=124 ms) | t=251496 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=8) | t=251640 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=8, held=136 ms) | t=251776 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=9) | t=251912 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=9, held=80 ms) | t=251992 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=1) | t=252826 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=1, held=194 ms) | t=253020 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=2) | t=253360 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=2, held=174 ms) | t=253534 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=3) | t=253874 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=3, held=190 ms) | t=254064 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=4) | t=254458 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=4, held=144 ms) | t=254602 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=5) | t=254898 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=5, held=110 ms) | t=255008 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=6) | t=255174 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=6, held=98 ms) | t=255272 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=7) | t=255346 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=7, held=150 ms) | t=255496 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=8) | t=255702 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=8, held=86 ms) | t=255788 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=9) | t=256356 ms | mask=[G10:0 G11:1 G12:0] sim=1
+STATUS t=256434 ms | G10(p=9,r=9,g=0,s=1) G11(p=9,r=8,g=0,s=0) G12(p=0,r=0,g=0,s=1)
+EVENT BTN2_GPIO11 RELEASE (count=9, held=138 ms) | t=256494 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=1) | t=257162 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=1, held=122 ms) | t=257284 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=2) | t=257638 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=2, held=160 ms) | t=257798 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=3) | t=258066 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=3, held=128 ms) | t=258194 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=4) | t=258412 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=4, held=122 ms) | t=258534 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=5) | t=258682 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=5, held=94 ms) | t=258776 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=6) | t=259084 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=6, held=132 ms) | t=259216 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=7) | t=259412 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=7, held=152 ms) | t=259564 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN3_GPIO12 PRESS (count=8) | t=259780 ms | mask=[G10:0 G11:0 G12:1] sim=1
+EVENT BTN3_GPIO12 RELEASE (count=8, held=104 ms) | t=259884 ms | mask=[G10:0 G11:0 G12:0] sim=0
+STATUS t=261434 ms | G10(p=9,r=9,g=0,s=1) G11(p=9,r=9,g=0,s=1) G12(p=8,r=8,g=0,s=1)
+EVENT BTN1_GPIO10 PRESS (count=10) | t=264338 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=10, held=146 ms) | t=264484 ms | mask=[G10:0 G11:0 G12:0] sim=0
+STATUS t=266434 ms | G10(p=10,r=10,g=0,s=1) G11(p=9,r=9,g=0,s=1) G12(p=8,r=8,g=0,s=1)
+EVENT BTN1_GPIO10 PRESS (count=11) | t=266452 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN2_GPIO11 PRESS (count=10) | t=266456 ms | mask=[G10:1 G11:1 G12:0] sim=2
+EVENT BTN1_GPIO10 RELEASE (count=11, held=162 ms) | t=266614 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=10, held=184 ms) | t=266640 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=12) | t=267538 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN2_GPIO11 PRESS (count=11) | t=267538 ms | mask=[G10:1 G11:1 G12:0] sim=2
+EVENT BTN3_GPIO12 PRESS (count=9) | t=267544 ms | mask=[G10:1 G11:1 G12:1] sim=3
+EVENT BTN3_GPIO12 RELEASE (count=9, held=140 ms) | t=267684 ms | mask=[G10:1 G11:1 G12:0] sim=2
+EVENT BTN2_GPIO11 RELEASE (count=11, held=150 ms) | t=267688 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=12, held=166 ms) | t=267704 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=13) | t=268478 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=13, held=142 ms) | t=268620 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=14) | t=269044 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=14, held=158 ms) | t=269202 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=15) | t=269474 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=15, held=158 ms) | t=269632 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=16) | t=270010 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=16, held=166 ms) | t=270176 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=17) | t=270482 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=17, held=190 ms) | t=270672 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=18) | t=270922 ms | mask=[G10:1 G11:0 G12:0] sim=1
+EVENT BTN1_GPIO10 RELEASE (count=18, held=164 ms) | t=271086 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN1_GPIO10 PRESS (count=19) | t=271364 ms | mask=[G10:1 G11:0 G12:0] sim=1
+STATUS t=271434 ms | G10(p=19,r=18,g=0,s=0) G11(p=11,r=11,g=0,s=1) G12(p=9,r=9,g=0,s=1)
+EVENT BTN1_GPIO10 RELEASE (count=19, held=148 ms) | t=271512 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=12) | t=272106 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=12, held=158 ms) | t=272264 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=13) | t=272620 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=13, held=182 ms) | t=272802 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=14) | t=273216 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=14, held=160 ms) | t=273376 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=15) | t=273644 ms | mask=[G10:0 G11:1 G12:0] sim=1
+EVENT BTN2_GPIO11 RELEASE (count=15, held=182 ms) | t=273826 ms | mask=[G10:0 G11:0 G12:0] sim=0
+EVENT BTN2_GPIO11 PRESS (count=16) | t=274094 ms | mask=[G10:0 G11:1 G12:0] sim=1

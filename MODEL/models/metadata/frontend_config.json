@@ -1,0 +1,28 @@
+{
+  "sample_rate": 16000,
+  "window_size": 30,
+  "window_step": 20,
+  "num_channels": 40,
+  "upper_band_limit": 7500.0,
+  "lower_band_limit": 125.0,
+  "smoothing_bits": 10,
+  "even_smoothing": 0.025,
+  "odd_smoothing": 0.06,
+  "min_signal_remaining": 0.05,
+  "enable_pcan": true,
+  "pcan_strength": 0.95,
+  "pcan_offset": 80.0,
+  "gain_bits": 21,
+  "enable_log": true,
+  "scale_shift": 6,
+  "left_context": 0,
+  "right_context": 0,
+  "frame_stride": 1,
+  "zero_padding": false,
+  "out_scale": 1,
+  "output_scale_factor": 0.0390625,
+  "expected_shape": [
+    49,
+    40
+  ]
+}

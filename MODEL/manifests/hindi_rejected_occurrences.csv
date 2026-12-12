@@ -1,0 +1,92 @@
+﻿shard_file,fname,speaker_id,assigned_split,canonical_keyword,raw_token,occ_idx,stage,reason
+hindi/train-00000-of-00032.parquet,844424930946952-736-f.m4a,736,test,नहीं,नहीं,0,window_validation,Target longer than 1s (20160 samples) - would truncate
+hindi/train-00000-of-00032.parquet,844424931062325-736-f.m4a,736,test,बंद,बंद,0,window_validation,"Window [43520, 59520] overlaps target 'नहीं' [54080, 57280]"
+hindi/train-00000-of-00032.parquet,844424931062325-736-f.m4a,736,test,नहीं,नहीं,1,window_validation,"Window [47680, 63680] overlaps target 'बंद' [50240, 52800]"
+hindi/train-00000-of-00032.parquet,844424930582239-268-f.m4a,268,test,शुरू,शुरू,0,window_validation,Target longer than 1s (16320 samples) - would truncate
+hindi/train-00001-of-00032.parquet,844424930591768-1128-f.m4a,1128,test,नहीं,नहीं,0,window_validation,"Window [22080, 38080] overlaps target 'शुरू' [33280, 37440]"
+hindi/train-00001-of-00032.parquet,844424930591768-1128-f.m4a,1128,test,शुरू,शुरू,1,window_validation,"Window [27360, 43360] overlaps target 'नहीं' [27840, 32320]"
+hindi/train-00001-of-00032.parquet,844424930865707-252-f.m4a,252,test,शुरू,शुरू,0,window_validation,"Window [24960, 40960] overlaps target 'नहीं' [35520, 39360]"
+hindi/train-00001-of-00032.parquet,844424930865707-252-f.m4a,252,test,नहीं,नहीं,1,window_validation,"Window [29440, 45440] overlaps target 'शुरू' [31040, 34880]"
+hindi/train-00002-of-00032.parquet,844424932405300-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (20480 samples) - would truncate
+hindi/train-00002-of-00032.parquet,844424932350956-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (21440 samples) - would truncate
+hindi/train-00003-of-00032.parquet,844424931019934-326-f.m4a,326,test,बंद,बंद,0,window_validation,"Window [39200, 55200] overlaps target 'नहीं' [54400, 58240]"
+hindi/train-00003-of-00032.parquet,844424931019934-326-f.m4a,326,test,नहीं,नहीं,1,window_validation,"Window [48320, 64320] overlaps target 'बंद' [45440, 48960]"
+hindi/train-00003-of-00032.parquet,844424930874161-3-f.m4a,3,val,शुरू,शुरू,0,window_validation,"Window [74880, 90880] overlaps target 'नहीं' [85120, 88320]"
+hindi/train-00003-of-00032.parquet,844424930874161-3-f.m4a,3,val,नहीं,नहीं,1,window_validation,"Window [78720, 94720] overlaps target 'शुरू' [80960, 84800]"
+hindi/train-00004-of-00032.parquet,844424931075151-394-f.m4a,394,train,शुरू,शुरू,0,window_validation,"Window [30880, 46880] overlaps target 'नहीं' [41920, 45440]"
+hindi/train-00004-of-00032.parquet,844424931075151-394-f.m4a,394,train,नहीं,नहीं,1,window_validation,"Window [35680, 51680] overlaps target 'शुरू' [36800, 40960]"
+hindi/train-00005-of-00032.parquet,844424930893059-229-f.m4a,229,train,नहीं,नहीं,0,window_validation,"Window [0, 16000] overlaps target 'नहीं' [10560, 14080]"
+hindi/train-00005-of-00032.parquet,844424930893059-229-f.m4a,229,train,नहीं,नहीं,1,window_validation,"Window [4320, 20320] overlaps target 'नहीं' [5760, 10240]"
+hindi/train-00005-of-00032.parquet,844424930690025-229-f.m4a,229,train,शुरू,शुरू,0,window_validation,Target longer than 1s (17600 samples) - would truncate
+hindi/train-00006-of-00032.parquet,844424931297245-394-f.m4a,394,train,नहीं,नहीं,0,window_validation,Target longer than 1s (17920 samples) - would truncate
+hindi/train-00006-of-00032.parquet,844424931018948-590-f.m4a,590,train,नहीं,नहीं,0,window_validation,"Window [52800, 68800] overlaps target 'नहीं' [67840, 71360]"
+hindi/train-00006-of-00032.parquet,844424931018948-590-f.m4a,590,train,नहीं,नहीं,1,window_validation,"Window [61600, 77600] overlaps target 'नहीं' [59200, 62400]"
+hindi/train-00008-of-00032.parquet,844424932608606-645-f.m4a,645,train,बंद,बंद,0,window_validation,"Window [43840, 59840] overlaps target 'नहीं' [53760, 56960]"
+hindi/train-00008-of-00032.parquet,844424932608606-645-f.m4a,645,train,नहीं,नहीं,1,window_validation,"Window [47360, 63360] overlaps target 'बंद' [50560, 53120]"
+hindi/train-00008-of-00032.parquet,844424930577235-454-f.m4a,454,train,शुरू,शुरू,0,window_validation,"Window [47360, 63360] overlaps target 'नहीं' [58560, 62080]"
+hindi/train-00008-of-00032.parquet,844424930577235-454-f.m4a,454,train,नहीं,नहीं,1,window_validation,"Window [52320, 68320] overlaps target 'शुरू' [53120, 57600]"
+hindi/train-00008-of-00032.parquet,844424932310690-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (21440 samples) - would truncate
+hindi/train-00009-of-00032.parquet,844424932336768-384-f.m4a,384,train,शुरू,शुरू,0,window_validation,Target longer than 1s (23680 samples) - would truncate
+hindi/train-00010-of-00032.parquet,844424932424497-384-f.m4a,384,train,शुरू,शुरू,0,window_validation,"Window [36000, 52000] overlaps target 'नहीं' [47360, 52160]"
+hindi/train-00010-of-00032.parquet,844424932424497-384-f.m4a,384,train,नहीं,नहीं,1,window_validation,"Window [41760, 57760] overlaps target 'शुरू' [41600, 46400]"
+hindi/train-00010-of-00032.parquet,844424930704834-326-f.m4a,326,test,शुरू,शुरू,0,window_validation,"Window [19680, 35680] overlaps target 'नहीं' [34560, 38720]"
+hindi/train-00010-of-00032.parquet,844424930704834-326-f.m4a,326,test,नहीं,नहीं,1,window_validation,"Window [28640, 44640] overlaps target 'शुरू' [25280, 30080]"
+hindi/train-00011-of-00032.parquet,844424932387777-384-f.m4a,384,train,नहीं,नहीं,1,window_validation,Target longer than 1s (22400 samples) - would truncate
+hindi/train-00011-of-00032.parquet,844424931060563-384-f.m4a,384,train,नहीं,नहीं,1,window_validation,Target longer than 1s (22400 samples) - would truncate
+hindi/train-00011-of-00032.parquet,844424932711170-645-f.m4a,645,train,बंद,बंद,0,window_validation,"Window [29760, 45760] overlaps target 'नहीं' [40000, 43200]"
+hindi/train-00011-of-00032.parquet,844424932711170-645-f.m4a,645,train,नहीं,नहीं,1,window_validation,"Window [33600, 49600] overlaps target 'बंद' [36480, 39040]"
+hindi/train-00013-of-00032.parquet,844424930685669-252-f.m4a,252,test,शुरू,शुरू,0,window_validation,"Window [53440, 69440] overlaps target 'नहीं' [64640, 68800]"
+hindi/train-00013-of-00032.parquet,844424930685669-252-f.m4a,252,test,नहीं,नहीं,1,window_validation,"Window [58720, 74720] overlaps target 'शुरू' [59200, 63680]"
+hindi/train-00013-of-00032.parquet,844424932433192-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (18240 samples) - would truncate
+hindi/train-00014-of-00032.parquet,844424931280927-277-f.m4a,277,train,शुरू,शुरू,0,window_validation,"Window [53760, 69760] overlaps target 'नहीं' [64959, 69440]"
+hindi/train-00014-of-00032.parquet,844424931280927-277-f.m4a,277,train,नहीं,नहीं,1,window_validation,"Window [59199, 75199] overlaps target 'शुरू' [59520, 64000]"
+hindi/train-00014-of-00032.parquet,844424931010598-229-f.m4a,229,train,बंद,बंद,0,window_validation,"Window [49280, 65280] overlaps target 'नहीं' [59840, 63040]"
+hindi/train-00014-of-00032.parquet,844424931010598-229-f.m4a,229,train,नहीं,नहीं,1,window_validation,"Window [53440, 69440] overlaps target 'बंद' [56000, 58560]"
+hindi/train-00014-of-00032.parquet,844424932907601-3-f.m4a,3,val,नहीं,नहीं,0,window_validation,"Window [31680, 47680] overlaps target 'शुरू' [42880, 47680]"
+hindi/train-00014-of-00032.parquet,844424932907601-3-f.m4a,3,val,शुरू,शुरू,1,window_validation,"Window [37280, 53280] overlaps target 'नहीं' [37440, 41920]"
+hindi/train-00014-of-00032.parquet,844424932433222-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (19840 samples) - would truncate
+hindi/train-00014-of-00032.parquet,844424932779785-1128-f.m4a,1128,test,बंद,बंद,0,window_validation,"Window [28480, 44480] overlaps target 'नहीं' [39040, 42880]"
+hindi/train-00014-of-00032.parquet,844424932779785-1128-f.m4a,1128,test,नहीं,नहीं,1,window_validation,"Window [32960, 48960] overlaps target 'बंद' [35200, 37760]"
+hindi/train-00014-of-00032.parquet,844424930788112-458-f.m4a,458,train,शुरू,शुरू,0,window_validation,"Window [42880, 58880] overlaps target 'नहीं' [53760, 57600]"
+hindi/train-00014-of-00032.parquet,844424930788112-458-f.m4a,458,train,नहीं,नहीं,1,window_validation,"Window [47680, 63680] overlaps target 'शुरू' [48960, 52800]"
+hindi/train-00015-of-00032.parquet,844424930997992-383-f.m4a,383,train,नहीं,नहीं,0,window_validation,"Window [82880, 98880] overlaps target 'नहीं' [94720, 98560]"
+hindi/train-00015-of-00032.parquet,844424930997992-383-f.m4a,383,train,नहीं,नहीं,1,window_validation,"Window [88640, 104640] overlaps target 'नहीं' [88640, 93120]"
+hindi/train-00015-of-00032.parquet,844424930827738-329-f.m4a,329,train,नहीं,नहीं,0,window_validation,"Window [37120, 53120] overlaps target 'शुरू' [47360, 51840]"
+hindi/train-00015-of-00032.parquet,844424930827738-329-f.m4a,329,train,शुरू,शुरू,1,window_validation,"Window [41600, 57600] overlaps target 'नहीं' [43200, 47040]"
+hindi/train-00016-of-00032.parquet,844424932734404-346-f.m4a,346,train,शुरू,शुरू,0,window_validation,"Window [33600, 49600] overlaps target 'नहीं' [44800, 49280]"
+hindi/train-00016-of-00032.parquet,844424932734404-346-f.m4a,346,train,नहीं,नहीं,1,window_validation,"Window [39040, 55040] overlaps target 'शुरू' [39680, 43520]"
+hindi/train-00016-of-00032.parquet,844424930685566-326-f.m4a,326,test,शुरू,शुरू,0,window_validation,"Window [40480, 56480] overlaps target 'नहीं' [52160, 56320]"
+hindi/train-00016-of-00032.parquet,844424930685566-326-f.m4a,326,test,नहीं,नहीं,1,window_validation,"Window [46240, 62240] overlaps target 'शुरू' [46080, 50880]"
+hindi/train-00016-of-00032.parquet,844424930670674-329-f.m4a,329,train,शुरू,शुरू,0,window_validation,"Window [16960, 32960] overlaps target 'नहीं' [27520, 30720]"
+hindi/train-00016-of-00032.parquet,844424930670674-329-f.m4a,329,train,नहीं,नहीं,1,window_validation,"Window [21120, 37120] overlaps target 'शुरू' [23360, 26560]"
+hindi/train-00017-of-00032.parquet,844424931060584-384-f.m4a,384,train,नहीं,नहीं,1,window_validation,Target longer than 1s (20160 samples) - would truncate
+hindi/train-00018-of-00032.parquet,844424930567980-1148-f.m4a,1148,train,नहीं,नहीं,0,window_validation,"Window [58400, 74400] overlaps target 'बंद' [69440, 72320]"
+hindi/train-00018-of-00032.parquet,844424930567980-1148-f.m4a,1148,train,बंद,बंद,1,window_validation,"Window [62880, 78880] overlaps target 'नहीं' [64000, 68800]"
+hindi/train-00019-of-00032.parquet,844424932424480-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (24000 samples) - would truncate
+hindi/train-00019-of-00032.parquet,844424930784027-252-f.m4a,252,test,बंद,बंद,0,window_validation,"Window [47360, 63360] overlaps target 'नहीं' [58560, 62720]"
+hindi/train-00019-of-00032.parquet,844424930784027-252-f.m4a,252,test,नहीं,नहीं,1,window_validation,"Window [52640, 68640] overlaps target 'बंद' [53760, 56960]"
+hindi/train-00019-of-00032.parquet,844424930604833-229-f.m4a,229,train,नहीं,नहीं,0,window_validation,Target longer than 1s (16640 samples) - would truncate
+hindi/train-00020-of-00032.parquet,844424931168940-590-f.m4a,590,train,शुरू,शुरू,0,window_validation,"Window [38880, 54880] overlaps target 'नहीं' [49280, 51520]"
+hindi/train-00020-of-00032.parquet,844424931168940-590-f.m4a,590,train,नहीं,नहीं,1,window_validation,"Window [42400, 58400] overlaps target 'शुरू' [45120, 48640]"
+hindi/train-00020-of-00032.parquet,844424930938780-1148-f.m4a,1148,train,बंद,बंद,0,window_validation,"Window [57600, 73600] overlaps target 'नहीं' [68480, 72320]"
+hindi/train-00020-of-00032.parquet,844424930938780-1148-f.m4a,1148,train,नहीं,नहीं,1,window_validation,"Window [62400, 78400] overlaps target 'बंद' [64000, 67200]"
+hindi/train-00022-of-00032.parquet,844424932802951-727-f.m4a,727,train,शुरू,शुरू,0,window_validation,"Window [40480, 56480] overlaps target 'नहीं' [51200, 54720]"
+hindi/train-00022-of-00032.parquet,844424932802951-727-f.m4a,727,train,नहीं,नहीं,1,window_validation,"Window [44960, 60960] overlaps target 'शुरू' [46720, 50240]"
+hindi/train-00023-of-00032.parquet,844424931149516-590-f.m4a,590,train,शुरू,शुरू,0,window_validation,"Window [38560, 54560] overlaps target 'नहीं' [48960, 51200]"
+hindi/train-00023-of-00032.parquet,844424931149516-590-f.m4a,590,train,नहीं,नहीं,1,window_validation,"Window [42080, 58080] overlaps target 'शुरू' [44800, 48320]"
+hindi/train-00023-of-00032.parquet,844424933059349-888-f.m4a,888,train,शुरू,शुरू,0,window_validation,"Window [29280, 45280] overlaps target 'नहीं' [39360, 42560]"
+hindi/train-00023-of-00032.parquet,844424933059349-888-f.m4a,888,train,नहीं,नही,1,window_validation,"Window [32960, 48960] overlaps target 'शुरू' [35520, 39040]"
+hindi/train-00024-of-00032.parquet,844424932319083-1160-m.m4a,1160,train,शुरू,शुरू,0,window_validation,"Window [34400, 50400] overlaps target 'नहीं' [44800, 48000]"
+hindi/train-00024-of-00032.parquet,844424932319083-1160-m.m4a,1160,train,नहीं,नहीं,1,window_validation,"Window [38400, 54400] overlaps target 'शुरू' [40640, 44160]"
+hindi/train-00024-of-00032.parquet,844424932426138-1160-m.m4a,1160,train,नहीं,नहीं,0,window_validation,Target longer than 1s (19200 samples) - would truncate
+hindi/train-00025-of-00032.parquet,844424931230231-977-m.m4a,977,val,नहीं,नहीं,0,window_validation,Target longer than 1s (16640 samples) - would truncate
+hindi/train-00025-of-00032.parquet,844424932402048-1160-m.m4a,1160,train,नहीं,नहीं,0,window_validation,"Window [35200, 51200] overlaps target 'नहीं' [50880, 58560]"
+hindi/train-00026-of-00032.parquet,844424930625355-684-m.m4a,684,train,शुरू,शुरू,0,window_validation,Target longer than 1s (16320 samples) - would truncate
+hindi/train-00026-of-00032.parquet,844424931169415-1133-m.m4a,1133,train,बंद,बंद,0,window_validation,"Window [48480, 64480] overlaps target 'नहीं' [58560, 61440]"
+hindi/train-00026-of-00032.parquet,844424931169415-1133-m.m4a,1133,train,नहीं,नहीं,1,window_validation,"Window [52000, 68000] overlaps target 'बंद' [55040, 57920]"
+hindi/train-00026-of-00032.parquet,844424931009196-1133-m.m4a,1133,train,नहीं,नहीं,0,window_validation,Target longer than 1s (20160 samples) - would truncate
+hindi/train-00027-of-00032.parquet,844424933470766-934-m.m4a,934,train,नहीं,नहीं,0,window_validation,Target longer than 1s (18880 samples) - would truncate
+hindi/train-00027-of-00032.parquet,844424933481452-662-m.m4a,662,train,नहीं,नहीं,1,window_validation,Target longer than 1s (18240 samples) - would truncate
+hindi/train-00030-of-00032.parquet,844424933454517-1191-m.m4a,1191,train,नहीं,नहीं,0,window_validation,Target longer than 1s (16960 samples) - would truncate
+hindi/valid-00000-of-00002.parquet,844424932387841-384-f.m4a,384,train,शुरू,शुरू,0,window_validation,Target longer than 1s (23360 samples) - would truncate
+hindi/valid-00000-of-00002.parquet,844424932433163-384-f.m4a,384,train,नहीं,नहीं,0,window_validation,Target longer than 1s (16320 samples) - would truncate

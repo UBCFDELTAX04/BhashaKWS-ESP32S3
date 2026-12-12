@@ -1,0 +1,13 @@
+# License — Decision Required
+
+> **Status: NOT YET ESTABLISHED (Repository is PRIVATE)**
+
+A project-wide license file has intentionally **not** been generated automatically because the intended license for this repository requires the owner's decision.
+
+Before making this repository public or redistributing derived artifacts, note the distinct licenses of upstream components:
+
+1. **Google Speech Commands v0.02** (training/eval data, not bundled): **CC BY 4.0** (attribution required).
+2. **AI4Bharat Kathbath** (Hindi training/eval data, gated, not bundled): **CC BY 4.0** (attribution required; Hugging Face terms acceptance required for access).
+3. **Forced Aligner (`MahmoudAshraf/mms-300m-1130-forced-aligner`)** (used only during Hindi word boundary extraction): **CC BY-NC 4.0** (Non-Commercial). Assess whether this affects any intended commercial distribution of the resulting trained weights or derived model artifacts.
+4. **Arduino & TFLite Micro libraries** (not bundled; installed via Arduino Library Manager / GitHub): governed by their respective upstream licenses (`Chirale_TensorFLowLite`, `Adafruit SSD1306`, `Adafruit GFX Library`, `Adafruit BusIO`, `esp32` Arduino Core).
+5. **Original project code, firmware, documentation, and trained model weights**: copyright of the repository author; choose a license (e.g., MIT, Apache-2.0, CC BY-NC 4.0, or All Rights Reserved) and replace this file.

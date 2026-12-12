@@ -1,0 +1,54 @@
+﻿
+==================================================
+S12-PERIPHERAL-05B: CONTROLLED PERIPHERAL INTEGRATION
+TELEM stage=BOOT free_int=155468 min_int=150192 free_dma=147708 free_psram=8386096 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=0 rst=USB_RESET
+I2S0_RX_INIT: OK (0,0,0)
+I2S1_TX_INIT: OK (0,0,0)
+TELEM stage=INIT_COMPLETE free_int=112840 min_int=112740 free_dma=105080 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=0 rst=USB_RESET
+05B_READY (commands: CP1, CP2, CP3, CP4, CP5, RUN_ALL)
+
+=== CP1 (05B-1): I2S CONTROLLER COEXISTENCE ===
+CP1_RX_PRE n=16000 mean=-3011.36 rms=3149.48 peak=4152 rx_err=0
+CP1_TX_TONE ok=true dur_ms=278.48 tx_err=0
+CP1_RX_POST n=16000 mean=-1319.25 rms=1389.18 peak=2655 rx_err=0
+TELEM stage=CP1_DONE free_int=112608 min_int=112524 free_dma=104848 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=0 rst=USB_RESET
+
+=== CP2 (05B-2): CONTINUOUS MIC ACQUISITION (CORE 0 -> RING) ===
+CP2_WIN=0 ok=true n=16000 mean=-347.60 rms=466.16 peak=1222
+CP2_WIN=1 ok=true n=16000 mean=-219.57 rms=436.68 peak=1321
+CP2_WIN=2 ok=true n=16000 mean=-165.44 rms=238.55 peak=739
+CP2_COUNTERS delta_ovf=0 delta_und=0 delta_drop=0
+TELEM stage=CP2_DONE free_int=107880 min_int=107880 free_dma=100120 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=48128 rst=USB_RESET
+
+=== CP3 (05B-3): FRONTEND & MODEL INTEGRATION ===
+CP3_REF vec=vec0_silence status=OK pred=0(_silence_) prob=0.9922 inf_ms=310.60
+CP3_REF vec=vec1_low_speech_like status=OK pred=3(no) prob=0.5078 inf_ms=310.15
+CP3_REF vec=vec2_high_speech_like status=OK pred=6(????????????) prob=0.9727 inf_ms=310.17
+CP3_REF vec=vec3_bg_noise status=OK pred=0(_silence_) prob=0.7891 inf_ms=310.26
+CP3_REF vec=vec4_hindi_shuru status=OK pred=7(????????????) prob=0.8555 inf_ms=310.40
+CP3_REF vec=vec5_english_stop status=OK pred=2(stop) prob=0.9922 inf_ms=310.39
+CP3_REF vec=vec6_hindi_band status=OK pred=5(?????????) prob=0.9961 inf_ms=310.54
+CP3_REF vec=vec7_hindi_nahi status=OK pred=6(????????????) prob=0.9609 inf_ms=310.45
+CP3_REF vec=vec8_english_no status=OK pred=3(no) prob=0.9219 inf_ms=310.57
+CP3_REF vec=vec9_english_go status=OK pred=4(go) prob=0.8750 inf_ms=310.42
+CP3_LIVE win=0 ok=true fe_ms=26.38 inf_ms=310.60 pred=1(_unknown_) prob=0.2891
+CP3_LIVE win=1 ok=true fe_ms=26.48 inf_ms=310.60 pred=5(?????????) prob=0.5742
+CP3_LIVE win=2 ok=true fe_ms=26.39 inf_ms=310.60 pred=4(go) prob=0.6094
+CP3_LIVE win=3 ok=true fe_ms=26.44 inf_ms=310.60 pred=0(_silence_) prob=0.9883
+CP3_LIVE win=4 ok=true fe_ms=26.47 inf_ms=310.53 pred=0(_silence_) prob=0.9961
+CP3_COUNTERS delta_ovf=0 delta_drop=0
+TELEM stage=CP3_DONE free_int=107680 min_int=107572 free_dma=99920 free_psram=8352548 rx_err=0 tx_err=0 ovf=25792 und=0 drop=25792 cap=183296 rst=USB_RESET
+
+=== CP4 (05B-4): OLED & BUTTONS INTEGRATION ===
+CP4_WIN=0 ok=true fe_ms=26.43 inf_ms=310.62 oled_ms=26.28 pred=_silence_ prob=0.6250 btns=[0,0,0]
+CP4_WIN=1 ok=true fe_ms=26.37 inf_ms=310.56 oled_ms=26.29 pred=_silence_ prob=0.9180 btns=[0,0,0]
+CP4_WIN=2 ok=true fe_ms=26.55 inf_ms=310.62 oled_ms=26.29 pred=_silence_ prob=0.8633 btns=[0,0,0]
+CP4_COUNTERS delta_ovf=0 delta_drop=0
+TELEM stage=CP4_DONE free_int=107680 min_int=107500 free_dma=99920 free_psram=8352548 rx_err=0 tx_err=0 ovf=25792 und=0 drop=25792 cap=237056 rst=USB_RESET
+
+=== CP5 (05B-5): AMPLIFIER FEEDBACK & MUTE GATING ===
+CP5_SPK ok=true spk_ms=83.33 muted_n=4608 muted_rms=0.00 muted_peak=0
+CP5_POST ok=true post_rms=320.00 post_peak=955 fe_ms=26.36 inf_ms=310.60 oled_ms=26.27 pred=_silence_ prob=0.9453
+CP5_COUNTERS delta_ovf=0 delta_drop=0
+TELEM stage=CP5_DONE free_int=107680 min_int=107500 free_dma=99920 free_psram=8352548 rx_err=0 tx_err=0 ovf=25792 und=0 drop=25792 cap=263680 rst=USB_RESET
+ALL_05B_CHECKPOINTS_DONE

@@ -1,0 +1,22 @@
+=== S12B: ESP32-S3 TFLM BARE-BOARD MODEL LOADING TEST ===
+Chip: ESP32-S3 rev 2 | CPU: 240 MHz
+Flash size: 8388608 bytes | PSRAM size: 8388608 bytes | Free PSRAM: 8386096 bytes
+Free heap before interpreter: 213836 bytes (internal free: 213836 bytes)
+Arena ptr: 0x3FC99810 | in_internal_ram=true | initial_size=131072 bytes
+Model schema version: 3 (expected 3) | model_len=67056 bytes
+Operators registered: CONV_2D, DEPTHWISE_CONV_2D, MEAN, FULLY_CONNECTED, SOFTMAX (5/5 OK)
+AllocateTensors() status: kTfLiteOk (0)
+arena_used_bytes(): 123404 bytes (120.51 KB) / 131072 bytes
+Free heap after AllocateTensors(): 213356 bytes (internal free: 213356 bytes)
+Input[0] dims=(1,49,40,1) type=INT8 (9) bytes=1960 scale=0.10248162 zero_point=-128
+Output[0] dims=(1,8) type=INT8 (9) bytes=8 scale=0.00390625 zero_point=-128
+Class labels [0..7]:
+  [0] _silence_
+  [1] _unknown_
+  [2] stop
+  [3] no
+  [4] go
+  [5] ?????????
+  [6] ????????????
+  [7] ????????????
+=== S12B TEST COMPLETE ===

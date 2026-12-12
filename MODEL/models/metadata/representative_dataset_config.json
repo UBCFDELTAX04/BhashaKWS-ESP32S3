@@ -1,0 +1,8 @@
+{
+  "seed": 59185,
+  "source_split": "train_only",
+  "samples_per_class": 100,
+  "total_samples": 800,
+  "clean_half": 400,
+  "augmented_half": 400
+}

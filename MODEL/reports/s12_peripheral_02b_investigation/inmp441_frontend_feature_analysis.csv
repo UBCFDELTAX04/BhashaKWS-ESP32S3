@@ -1,0 +1,6 @@
+recording,condition,group,shape,fe_mean,fe_std,fe_min,fe_max,fe_median,fe_p10,fe_p90,fe_l2_energy_sum,frame_mean_min,frame_mean_max,frame_mean_range,temporal_std_of_frame_means,mean_frame_spectral_std
+1_quiet_room.wav,1_quiet_room,Silence,49x40,7.5061,5.7046,0.0,20.1562,8.6719,0.0,14.7656,174213.47,2.0303,16.4512,14.4209,3.8548,4.0639
+2_english_speech.wav,2_english_speech,Speech,49x40,7.3087,7.8785,0.0,25.3516,5.1953,0.0,18.6719,226354.78,0.0,19.5615,19.5615,5.5847,4.8955
+3_hindi_speech.wav,3_hindi_speech,Speech,49x40,7.6713,7.9515,0.0,25.1172,6.9141,0.0,18.5234,239268.16,0.0,20.2744,20.2744,6.0813,4.6121
+4_quiet_room_2.wav,4_quiet_room_2,Silence,49x40,6.8278,8.5587,0.0,25.7812,0.0,0.0,19.5312,234943.53,0.0,24.2598,24.2598,7.3232,3.5752
+5_speech_30cm.wav,5_speech_30cm,Speech,49x40,8.3996,7.6593,0.0,24.2188,9.2188,0.0,18.4023,253269.67,0.0,18.5879,18.5879,5.8454,4.6321

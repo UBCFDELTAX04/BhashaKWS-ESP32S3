@@ -1,0 +1,52 @@
+{
+  "scan_stats": {
+    "rows_scanned": 3880,
+    "male_rows_seen": 1632,
+    "female_rows_seen": 2248,
+    "magic_counts": {
+      "flac_magic": 3880
+    }
+  },
+  "total_recordings": 18,
+  "total_target_occurrences": 18,
+  "accepted_occurrences": 18,
+  "rejected_occurrences": 0,
+  "gender_recordings": {
+    "Male": 12,
+    "Female": 6
+  },
+  "unique_speakers": 9,
+  "codecs": {
+    "flac": 18
+  },
+  "per_class": {
+    "नहीं": {
+      "occurrences": 6,
+      "accepted": 6,
+      "rejected": 0,
+      "score_min": -1.0334,
+      "score_median": -0.0547,
+      "score_max": -0.0142
+    },
+    "शुरू": {
+      "occurrences": 6,
+      "accepted": 6,
+      "rejected": 0,
+      "score_min": -0.7863,
+      "score_median": -0.1566,
+      "score_max": -0.0092
+    },
+    "बंद": {
+      "occurrences": 6,
+      "accepted": 6,
+      "rejected": 0,
+      "score_min": -1.254,
+      "score_median": -0.1009,
+      "score_max": -0.0257
+    }
+  },
+  "avg_align_time_s": 0.0902,
+  "max_align_time_s": 0.7351,
+  "peak_vram_allocated_mb": 715.24,
+  "peak_vram_reserved_mb": 884.0
+}

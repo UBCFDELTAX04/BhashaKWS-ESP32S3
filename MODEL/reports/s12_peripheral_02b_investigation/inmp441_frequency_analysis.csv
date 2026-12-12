@@ -1,0 +1,6 @@
+recording,condition,group,total_ms_energy,dc_0hz_energy,dc_0hz_pct,near_dc_1_20hz_energy,near_dc_1_20hz_pct,below_125hz_total_energy,below_125hz_total_pct,below_125hz_ac_energy,below_125hz_ac_pct,band_125_7500hz_energy,band_125_7500hz_pct,band_125_7500hz_rms,above_7500hz_energy,above_7500hz_pct,top_ac_peaks
+1_quiet_room.wav,1_quiet_room,Silence,452858.0,231203.5,51.05,220993.88,48.8,452796.75,99.99,221593.25,48.93,60.75,0.01,7.7941,0.51,0.0,1Hz (41.84%); 3Hz (4.31%); 2Hz (0.92%)
+2_english_speech.wav,2_english_speech,Speech,45398.19,2896.4,6.38,13098.13,28.85,25822.51,56.88,22926.1,50.5,19570.94,43.11,139.8962,4.75,0.01,1Hz (16.49%); 2Hz (6.18%); 95Hz (4.43%)
+3_hindi_speech.wav,3_hindi_speech,Speech,111821.6,18507.63,16.55,41844.37,37.42,88954.33,79.55,70446.7,63.0,22861.65,20.44,151.2007,5.62,0.01,1Hz (20.22%); 98Hz (8.39%); 3Hz (6.61%)
+4_quiet_room_2.wav,4_quiet_room_2,Silence,1473561.39,32560.22,2.21,127483.83,8.65,162712.84,11.04,130152.62,8.83,1296148.55,87.96,1138.4852,14700.0,1.0,2Hz (3.39%); 1030Hz (3.35%); 3492Hz (2.29%)
+5_speech_30cm.wav,5_speech_30cm,Speech,16735.78,557.53,3.33,5704.52,34.09,10159.11,60.7,9601.58,57.37,6575.72,39.29,81.0908,0.95,0.01,2Hz (7.75%); 9Hz (5.43%); 10Hz (5.02%)

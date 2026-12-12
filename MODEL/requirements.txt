@@ -1,0 +1,27 @@
+# BhashaKWS-ESP32S3 — Verified Python Dependencies
+# Tested environment: Windows 11, Python 3.12.10
+# Note: ESP32-S3 firmware deployment does NOT require any of these packages.
+
+# --- Core: Model Inspection, Training, Evaluation, INT8 Quantisation & Export ---
+tensorflow==2.21.0
+keras==3.16.0
+numpy==2.5.5
+pandas==3.1.2
+soundfile==0.14.0
+scikit-learn==1.9.1
+
+# --- Optional: Dataset Acquisition & Hindi Forced Alignment (S6 Reproduction Only) ---
+# Uncomment below only if reproducing Hindi clip extraction from raw Kathbath shards.
+#
+# pyarrow==26.0.1
+# huggingface-hub==2.6.0
+# av==19.0.2
+#
+# PyTorch with CUDA 12.8 (from https://download.pytorch.org/whl/cu128):
+# torch==2.8.0+cu128
+# torchaudio==2.8.0+cu128
+#
+# Forced aligner (pinned commit verified in configs/s6_hindi_extraction.json):
+# ctc-forced-aligner==0.3.0
+# (commit: 277720ff832f6ec92bc97e32c7a6eda5dc466277)
+# Note: MahmoudAshraf/mms-300m-1130-forced-aligner weights are licensed CC BY-NC 4.0.

@@ -1,0 +1,104 @@
+﻿
+==================================================
+S12: INTEGRATED BILINGUAL TINYML KWS (ESP32-S3)
+Spoken confirmation module: DISABLED (awaiting 6 prerecorded samples)
+PSRAM snapshot_pcm: OK
+OLED_INIT: OK
+FRONTEND_INIT: OK
+I2S0_RX_INIT: OK
+
+=== S12 INTEGRATED: MODEL REFERENCE CHECK ===
+REF_VEC name=vec0_silence status=OK pred=0(_silence_) prob=0.9922 inf_ms=309.95
+REF_VEC name=vec1_low_speech_like status=OK pred=3(no) prob=0.5078 inf_ms=309.71
+REF_VEC name=vec2_high_speech_like status=OK pred=6(नहीं) prob=0.9727 inf_ms=309.72
+REF_VEC name=vec3_bg_noise status=OK pred=0(_silence_) prob=0.7891 inf_ms=309.77
+REF_VEC name=vec4_hindi_shuru status=OK pred=7(शुरू) prob=0.8555 inf_ms=309.87
+REF_VEC name=vec5_english_stop status=OK pred=2(stop) prob=0.9922 inf_ms=309.79
+REF_VEC name=vec6_hindi_band status=OK pred=5(बंद) prob=0.9961 inf_ms=309.74
+REF_VEC name=vec7_hindi_nahi status=OK pred=6(नहीं) prob=0.9609 inf_ms=309.74
+REF_VEC name=vec8_english_no status=OK pred=3(no) prob=0.9219 inf_ms=309.86
+REF_VEC name=vec9_english_go status=OK pred=4(go) prob=0.8750 inf_ms=309.77
+REF_CHECK_DONE pass=10/10
+TELEM tag=READY t_ms=12461 free_int=107876 min_int=107876 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=0 fe_ms=0.00 inf_ms=0.00 oled_ms=0.00 spk_ms=0.00 rst=USB_RESET
+S12_INTEGRATED_READY (commands: REF, TEST_SPK, PAUSE, LIVE)
+TRIAL pred=0(_silence_) conf=0.9883 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=13614 free_int=107876 min_int=107656 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=22016 fe_ms=26.47 inf_ms=310.61 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TEST_SPK ok=true spk_ms=246.00 tx_err=0
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=15246 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=48128 fe_ms=26.28 inf_ms=310.63 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=15727 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=55808 fe_ms=26.55 inf_ms=310.56 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=16238 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=64000 fe_ms=26.57 inf_ms=310.61 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=16749 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=72192 fe_ms=26.57 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=17230 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=79872 fe_ms=26.50 inf_ms=310.61 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=17741 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=88064 fe_ms=26.54 inf_ms=310.62 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=18222 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=95744 fe_ms=26.53 inf_ms=310.61 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=18733 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=103936 fe_ms=26.56 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=19244 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=112128 fe_ms=26.58 inf_ms=310.63 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=19725 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=119808 fe_ms=26.58 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=20236 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=128000 fe_ms=26.50 inf_ms=310.63 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=20747 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=136192 fe_ms=26.56 inf_ms=310.63 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=21228 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=143872 fe_ms=26.55 inf_ms=310.63 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=21739 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=152064 fe_ms=26.54 inf_ms=310.63 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=22220 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=159744 fe_ms=26.48 inf_ms=310.63 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=22731 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=167936 fe_ms=26.59 inf_ms=310.63 oled_ms=26.44 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=23247 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=176128 fe_ms=26.64 inf_ms=310.56 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=23723 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=183808 fe_ms=26.62 inf_ms=310.63 oled_ms=26.45 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=24239 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=192000 fe_ms=26.61 inf_ms=310.56 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=24750 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=200192 fe_ms=26.61 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=25231 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=207872 fe_ms=26.63 inf_ms=310.56 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=25742 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=216064 fe_ms=26.60 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=26223 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=223744 fe_ms=26.62 inf_ms=310.56 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=26734 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=231936 fe_ms=26.60 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=27245 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=240128 fe_ms=26.54 inf_ms=310.62 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=27726 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=247808 fe_ms=26.58 inf_ms=310.61 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=28237 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=256000 fe_ms=26.55 inf_ms=310.61 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=28748 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=264192 fe_ms=26.54 inf_ms=310.64 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=29229 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=271872 fe_ms=26.57 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=29740 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=280064 fe_ms=26.68 inf_ms=310.63 oled_ms=26.45 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=30221 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=287744 fe_ms=26.61 inf_ms=310.62 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=30732 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=295936 fe_ms=26.58 inf_ms=310.64 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=31243 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=304128 fe_ms=26.54 inf_ms=310.63 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=31724 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=311808 fe_ms=26.62 inf_ms=310.64 oled_ms=26.44 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=32235 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=320000 fe_ms=26.60 inf_ms=310.63 oled_ms=26.44 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=32751 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=328192 fe_ms=26.62 inf_ms=310.56 oled_ms=26.42 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=33227 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=335872 fe_ms=26.57 inf_ms=310.63 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=33743 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=344064 fe_ms=26.67 inf_ms=310.56 oled_ms=26.43 spk_ms=0.00 rst=USB_RESET
+TRIAL pred=0(_silence_) conf=0.9961 accepted=0 lockout=0 mode=CONT vol=LOW oled=ON
+TELEM tag=LIVE_WIN t_ms=34219 free_int=107876 min_int=107648 free_dma=100116 free_psram=8352548 rx_err=0 tx_err=0 ovf=0 und=0 drop=0 cap=351744 fe_ms=26.58 inf_ms=310.63 oled_ms=26.45 spk_ms=0.00 rst=USB_RESET

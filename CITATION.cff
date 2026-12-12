@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use BhashaKWS-ESP32S3 in your research or project, please cite it as below."
+title: "BhashaKWS-ESP32S3: Bilingual English-Hindi Keyword Spotting on ESP32-S3"
+type: software
+authors:
+  - name: "Project Author (TODO: replace with full name/ORCID before public release)"
+version: "0.1.0"
+date-released: "2026-12-12"
+keywords:
+  - tinyml
+  - keyword-spotting
+  - esp32-s3
+  - tflite-micro
+  - bilingual
+  - hindi
+  - english
+  - speech-commands
+  - kathbath
+notes: "Repository is currently PRIVATE. Update author metadata and LICENSE once the project license is finalized."

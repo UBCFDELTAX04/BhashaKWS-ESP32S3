@@ -1,0 +1,48 @@
+{
+  "total_recordings": 45,
+  "total_target_occurrences": 49,
+  "accepted_occurrences": 46,
+  "rejected_occurrences": 3,
+  "model_load_time_s": 4.976,
+  "avg_align_time_s": 0.0584,
+  "max_align_time_s": 0.4187,
+  "peak_vram_allocated_mb": 707.78,
+  "peak_vram_reserved_mb": 876.0,
+  "per_class": {
+    "नहीं": {
+      "occurrences": 18,
+      "accepted": 16,
+      "rejected": 2,
+      "score_min": -1.6111,
+      "score_median": -0.1155,
+      "score_max": -0.0359
+    },
+    "शुरू": {
+      "occurrences": 16,
+      "accepted": 16,
+      "rejected": 0,
+      "score_min": -1.5408,
+      "score_median": -0.3168,
+      "score_max": -0.0081
+    },
+    "बंद": {
+      "occurrences": 15,
+      "accepted": 14,
+      "rejected": 1,
+      "score_min": -1.0863,
+      "score_median": -0.0748,
+      "score_max": -0.0089
+    }
+  },
+  "by_codec": {
+    "flac": {
+      "occurrences": 49,
+      "accepted": 46
+    }
+  },
+  "unique_speakers_per_class": {
+    "नहीं": 9,
+    "शुरू": 10,
+    "बंद": 13
+  }
+}

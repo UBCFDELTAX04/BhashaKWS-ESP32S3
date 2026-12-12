@@ -1,0 +1,66 @@
+{
+  "project": "ESP_32s3_TINY_MLFM",
+  "labels_8class": [
+    "_silence_",
+    "_unknown_",
+    "stop",
+    "no",
+    "go",
+    "बंद",
+    "नहीं",
+    "शुरू"
+  ],
+  "labels_5class_hindi_baseline": [
+    "_silence_",
+    "_unknown_",
+    "बंद",
+    "नहीं",
+    "शुरू"
+  ],
+  "audio": {
+    "sample_rate": 16000,
+    "duration_s": 1.0,
+    "num_samples": 16000,
+    "dtype": "int16"
+  },
+  "microfrontend": {
+    "sample_rate": 16000,
+    "window_size": 30,
+    "window_step": 20,
+    "num_channels": 40,
+    "upper_band_limit": 7500.0,
+    "lower_band_limit": 125.0,
+    "smoothing_bits": 10,
+    "even_smoothing": 0.025,
+    "odd_smoothing": 0.06,
+    "min_signal_remaining": 0.05,
+    "enable_pcan": true,
+    "pcan_strength": 0.95,
+    "pcan_offset": 80.0,
+    "gain_bits": 21,
+    "enable_log": true,
+    "scale_shift": 6,
+    "left_context": 0,
+    "right_context": 0,
+    "frame_stride": 1,
+    "zero_padding": false,
+    "out_scale": 1,
+    "output_scale_factor": 0.0390625,
+    "expected_shape": [49, 40]
+  },
+  "augmentation_train_only": {
+    "seed": 59185,
+    "time_shift_ms": 100,
+    "noise_mix_prob": 0.8,
+    "noise_snr_db_min": 5.0,
+    "noise_snr_db_max": 15.0,
+    "gain_jitter_db_min": -6.0,
+    "gain_jitter_db_max": 6.0,
+    "spec_augment": {
+      "freq_mask_max_width": 6,
+      "num_freq_masks": 1,
+      "time_mask_max_width": 8,
+      "num_time_masks": 1
+    }
+  }
+}

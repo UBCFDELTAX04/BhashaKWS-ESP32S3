@@ -1,0 +1,4 @@
+sample_idx,fname,primary_target,stage,reason
+7,844424930946952-736-f.m4a,नहीं,window_validation,Target longer than 1s (20160 samples) - would truncate
+19,844424931062325-736-f.m4a,बंद,window_validation,"Window [43520, 59520] overlaps another target 'नहीं' [54080, 57280]"
+19,844424931062325-736-f.m4a,नहीं,window_validation,"Window [47680, 63680] overlaps another target 'बंद' [50240, 52800]"

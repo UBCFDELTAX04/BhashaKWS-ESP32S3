@@ -1,0 +1,6 @@
+recording,condition,group,sample_rate,channels,nframes,log_exact_match,mean_dc,raw_rms,ac_rms_mean_subtracted,std_dev,min_sample,max_sample,peak_abs,zero_pct,clip_pct
+1_quiet_room.wav,1_quiet_room,Silence,16000,1,16000,True,-480.8363,672.9473,470.802,470.802,-1426,364,1426,0.05,0.0
+2_english_speech.wav,2_english_speech,Speech,16000,1,16000,True,-53.8182,213.0685,206.1596,206.1596,-1076,555,1076,0.2437,0.0
+3_hindi_speech.wav,3_hindi_speech,Speech,16000,1,16000,True,136.0428,334.3974,305.4734,305.4734,-1046,1230,1230,0.1625,0.0
+4_quiet_room_2.wav,4_quiet_room_2,Silence,16000,1,16000,True,-180.4445,1213.9034,1200.4171,1200.4171,-9337,8856,9337,0.1063,0.0
+5_speech_30cm.wav,5_speech_30cm,Speech,16000,1,16000,True,-23.6121,129.3668,127.1937,127.1937,-681,374,681,0.2938,0.0

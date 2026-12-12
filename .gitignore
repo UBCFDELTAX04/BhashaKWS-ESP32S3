@@ -1,0 +1,51 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw datasets & downloaded caches (do NOT commit)
+data/
+MODEL/dataset/raw/
+MODEL/dataset/clips/
+MODEL/dataset/interim/
+*.tar.gz
+*.parquet
+hf_cache/
+
+# Firmware build outputs & temporary files
+build/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.bak
+*.tmp
+*.log
+
+# Personal audio recordings & scratch captures (preserve approved test assets explicitly if needed)
+mic_*.wav
+windows_mic_test.wav
+live_tests/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/settings.json
+.idea/
+
+# Credentials & secrets
+.env
+*.pem
+*.key
+hf_token*
+secrets.*

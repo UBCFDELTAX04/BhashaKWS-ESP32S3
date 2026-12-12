@@ -1,0 +1,10 @@
+scope,n_windows_full,rms_mean_full,n_windows_bom_bug,rms_mean_bom_bug,notes
+condition_1_quiet_room,3,773.3133,2,683.57,UTF-8 BOM on line 1 caused WIN=0 of 1_quiet_room to be skipped under utf-8
+condition_2_english_speech,3,261.67,3,261.67,Exact match
+condition_3_hindi_speech,3,420.61,3,420.61,Exact match
+condition_4_quiet_room_2,3,673.1667,3,673.1667,Exact match
+condition_5_speech_30cm,3,154.3067,3,154.3067,Exact match
+silence_arithmetic_of_cond_means,6,723.24,5,678.3683,Reported 678.37 = (683.57 + 673.17)/2; Corrected = (773.3133 + 673.1667)/2 = 723.24
+silence_pooled_windows,6,723.24,5,677.328,Equal to arithmetic mean when all conditions have 3 windows; 677.33 under 5-window bug
+speech_arithmetic_of_cond_means,9,278.8622,9,278.8622,All 9 speech windows parsed identically
+speech_to_silence_ratio_raw,15,0.3856,14,0.4111,Corrected ratio 0.3856x vs reported 0.4111x

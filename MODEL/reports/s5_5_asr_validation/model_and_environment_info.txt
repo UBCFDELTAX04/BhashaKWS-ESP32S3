@@ -1,0 +1,10 @@
+model_id: openai/whisper-small
+language: hi (explicitly configured, task=transcribe)
+torch: 2.8.0+cu128
+transformers: 5.26.0
+cuda_device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+model_dtype: torch.float16
+model_load_time_s: 185.659
+accepted_clips_count: 64
+total_inference_time_s: 187.549
+peak_vram_allocated_mb: 908.29

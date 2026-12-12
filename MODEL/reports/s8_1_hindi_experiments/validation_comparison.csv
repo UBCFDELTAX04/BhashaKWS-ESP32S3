@@ -1,0 +1,5 @@
+experiment,params,epochs_run,train_time_s,val_loss,val_acc,val_macro_f1,val_band_recall,val_unk_recall,val_nahi_recall,val_shuru_recall
+exp1_cap48k_s8weights_hiunk,37237,35,168.9,0.2483,0.915,0.8702,0.6667,0.6733,0.9697,0.9882
+exp2_cap48k_balanced_hiunk,37237,35,169.4,0.2286,0.915,0.881,0.8,0.7733,0.9379,0.9765
+exp3_cap48k_bal_modw_hiunk,37237,35,183.2,0.2803,0.8897,0.867,0.8,0.7867,0.8965,0.9647
+exp4_cap48k_bal_modw_enhiunk,37237,35,183.8,0.2732,0.9025,0.8892,0.9333,0.8033,0.9252,0.9765

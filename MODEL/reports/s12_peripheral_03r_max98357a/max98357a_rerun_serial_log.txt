@@ -1,0 +1,14 @@
+﻿
+=== MAX98357A RERUN SEQUENCE START ===
+TEST SILENCE dur_ms=300 frames=4800 samples_LR=9600 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST TONE_440_LOW freq=440Hz amp=2500 max_out=2500 frames=16000 samples_LR=32000 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST SILENCE dur_ms=400 frames=6400 samples_LR=12800 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST TONE_880_LOW freq=880Hz amp=2500 max_out=2500 frames=16000 samples_LR=32000 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST SILENCE dur_ms=400 frames=6400 samples_LR=12800 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST TONE_1000_LOW freq=1000Hz amp=2500 max_out=2500 frames=16000 samples_LR=32000 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST SILENCE dur_ms=400 frames=6400 samples_LR=12800 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST TONE_440_MED freq=440Hz amp=5000 max_out=5000 frames=16000 samples_LR=32000 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST SILENCE dur_ms=400 frames=6400 samples_LR=12800 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST AUDIO_CLIP target_peak=5000 frames=17064 samples_LR=34128 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+TEST SILENCE dur_ms=400 frames=6400 samples_LR=12800 err=0 heap_before=333524 heap_after=333524 rst=USB_RESET
+=== MAX98357A RERUN SEQUENCE DONE | min_free_heap=328212 ===

@@ -1,0 +1,30 @@
+{
+  "project": "ESP_32s3_TINY_MLFM",
+  "stage": "S6",
+  "dataset": "ai4bharat/Kathbath",
+  "dataset_licence": "CC BY 4.0",
+  "aligner_model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+  "aligner_model_licence": "CC BY-NC 4.0",
+  "ctc_aligner_commit": "277720ff832f6ec92bc97e32c7a6eda5dc466277",
+  "split_seed": 59185,
+  "split_ratios": {
+    "train": 0.70,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "sample_rate": 16000,
+  "window_samples": 16000,
+  "min_word_samples": 1280,
+  "canonical_targets": {
+    "बंद": ["बंद", "बन्द"],
+    "नहीं": ["नहीं", "नही"],
+    "शुरू": ["शुरू"]
+  },
+  "paths": {
+    "raw_kathbath_dir": "dataset/raw/kathbath_hindi",
+    "interim_dir": "dataset/interim",
+    "clips_hi_dir": "dataset/clips/hi",
+    "manifests_dir": "manifests",
+    "reports_dir": "reports/s6_full_hindi_extraction"
+  }
+}
